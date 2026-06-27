@@ -1,0 +1,678 @@
+[
+ {
+  "id": "ChIJAQAAAAQewVQRJXq4iGO7UxE",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 607-2889",
+  "internationalPhoneNumber": "+1 541-607-2889",
+  "formattedAddress": "712 Powers St, Eugene, OR 97402",
+  "rating": 4.8,
+  "websiteUri": "https://www.expertroofingeugene.com/",
+  "userRatingCount": 155,
+  "displayName": {
+   "text": "Expert Roofing Services LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ_zUpVwkfwVQR7eC9QZ_jJmw",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 246-6860",
+  "internationalPhoneNumber": "+1 541-246-6860",
+  "formattedAddress": "2175 W 2nd Ave, Eugene, OR 97402",
+  "rating": 4.5,
+  "websiteUri": "https://www.deschutesroofing.com/areas-we-serve/eugene-or/?utm_source=google&utm_medium=local&utm_campaign=gmb_listing",
+  "userRatingCount": 98,
+  "displayName": {
+   "text": "Deschutes Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ6ZFw0bkdwVQRvLDXhyB-MqI",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 688-1112",
+  "internationalPhoneNumber": "+1 541-688-1112",
+  "formattedAddress": "2935 Allane Ln, Eugene, OR 97402",
+  "rating": 4.8,
+  "websiteUri": "http://hueyandsonsroofing.com/",
+  "userRatingCount": 165,
+  "displayName": {
+   "text": "Huey & Sons Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJo835XCrhwFQRLEInSP4APbQ",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 357-4953",
+  "internationalPhoneNumber": "+1 541-357-4953",
+  "formattedAddress": "1265 35th St, Springfield, OR 97478",
+  "rating": 4.9,
+  "websiteUri": "https://www.highridgepro.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=springfield",
+  "userRatingCount": 148,
+  "displayName": {
+   "text": "High Ridge Roofing & Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJIYV4ZEkfwVQR1GnYsCwLUAI",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 603-6095",
+  "internationalPhoneNumber": "+1 541-603-6095",
+  "formattedAddress": "783 Grant St, Eugene, OR 97402",
+  "rating": 4.8,
+  "websiteUri": "http://fathersonroofingllc.com/",
+  "userRatingCount": 73,
+  "displayName": {
+   "text": "Father & Son Roofing LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ7xdeJ_jjwFQRXz0hbVCxAMw",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 844-2378",
+  "internationalPhoneNumber": "+1 541-844-2378",
+  "formattedAddress": "1574 Coburg Rd #280, Eugene, OR 97401",
+  "rating": 4.9,
+  "websiteUri": "https://bestroofingoregon.com/",
+  "userRatingCount": 103,
+  "displayName": {
+   "text": "BEST Roofing & Waterproofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJEaEB0xwewVQRjpTevHvovm4",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 515-4202",
+  "internationalPhoneNumber": "+1 541-515-4202",
+  "formattedAddress": "2585 Roosevelt Blvd a1, Eugene, OR 97402",
+  "rating": 4.9,
+  "websiteUri": "https://www.buzzlineroofing.com/",
+  "userRatingCount": 272,
+  "displayName": {
+   "text": "Buzzline Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJmX0S8kXgwFQROkL8TbqICOo",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 952-3261",
+  "internationalPhoneNumber": "+1 541-952-3261",
+  "formattedAddress": "1484 S B St, Springfield, OR 97477",
+  "rating": 4.7,
+  "websiteUri": "http://www.riverroofing.com/",
+  "userRatingCount": 149,
+  "displayName": {
+   "text": "River Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJP2dkkpzhwFQR4-2_4i6Yrn0",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 714-0575",
+  "internationalPhoneNumber": "+1 541-714-0575",
+  "formattedAddress": "751 W 7th Ave, Eugene, OR 97402",
+  "rating": 4.9,
+  "websiteUri": "https://ironheadroofing.com/",
+  "userRatingCount": 114,
+  "displayName": {
+   "text": "IronHead Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJp9sbbn4dwVQR2zI4bur41Ng",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 688-7663",
+  "internationalPhoneNumber": "+1 541-688-7663",
+  "formattedAddress": "3320 Industrial Ave, Springfield, OR 97478",
+  "rating": 4.7,
+  "websiteUri": "http://eugeneoregonroofers.com/",
+  "userRatingCount": 110,
+  "displayName": {
+   "text": "Pressure Point Roofing Eugene, LLC.",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJCUEEs03gwFQRlrDJrXRmv8k",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 729-9265",
+  "internationalPhoneNumber": "+1 541-729-9265",
+  "formattedAddress": "2580 W 5th Ave, Eugene, OR 97402",
+  "rating": 5,
+  "websiteUri": "https://gruwellroofing.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+  "userRatingCount": 77,
+  "displayName": {
+   "text": "Gruwell Roofing & Restoration",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJzaISSSyMwIoRnyRAbJpCJI4",
+  "types": [
+   "roofing_contractor",
+   "home_goods_store",
+   "store",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 799-0334",
+  "internationalPhoneNumber": "+1 541-799-0334",
+  "formattedAddress": "2868 Willamette St Ste B, Eugene, OR 97405",
+  "rating": 4.9,
+  "websiteUri": "https://homeprosconstruction.org/areas-we-serve-oregon-state/roofing-contractor-eugene-or/?utm_source=gbp",
+  "userRatingCount": 207,
+  "displayName": {
+   "text": "Home Pros Construction",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJTcxxb60dwVQRqxUsbdpiN90",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 275-2202",
+  "internationalPhoneNumber": "+1 541-275-2202",
+  "formattedAddress": "3922 W 1st Ave Ste C, Eugene, OR 97402",
+  "rating": 4.8,
+  "websiteUri": "https://www.klausroofingoforegon.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb-website&y_source=1_MTYzOTU1MjYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+  "userRatingCount": 165,
+  "displayName": {
+   "text": "Klaus Roofing Systems of Oregon",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJufBebksdwVQRFHujPFTyoMo",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 208-0594",
+  "internationalPhoneNumber": "+1 541-208-0594",
+  "formattedAddress": "1365 Interior St C, Eugene, OR 97402",
+  "rating": 4.8,
+  "websiteUri": "https://www.2ndchanceroofandchimney.com/",
+  "userRatingCount": 144,
+  "displayName": {
+   "text": "2nd Chance Roof & Chimney LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJbdpGwuUdwVQReE3dp_YdaZU",
+  "types": [
+   "roofing_contractor",
+   "home_goods_store",
+   "store",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 234-5610",
+  "internationalPhoneNumber": "+1 541-234-5610",
+  "formattedAddress": "1084 Postal Way, Springfield, OR 97477",
+  "rating": 4.7,
+  "websiteUri": "https://dabella.us/location/eugene/?utm_source=GBP&utm_medium=link&utm_campaign=eugeneGBP&utm_id=Google+Business+Profile+Clicks",
+  "userRatingCount": 2223,
+  "displayName": {
+   "text": "DaBella",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJfY4JZC0cwVQRPuvIRYAMJaA",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 344-1415",
+  "internationalPhoneNumber": "+1 541-344-1415",
+  "formattedAddress": "3237 W 1st Ave, Eugene, OR 97402",
+  "rating": 4.1,
+  "websiteUri": "https://www.evergreenroofing.com/",
+  "userRatingCount": 42,
+  "displayName": {
+   "text": "Evergreen Roofing of Oregon",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJTfAU-DgfwVQRay4HtgG2qFQ",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(971) 465-9774",
+  "internationalPhoneNumber": "+1 971-465-9774",
+  "formattedAddress": "3408 Bentley Ave, Eugene, OR 97405",
+  "rating": 5,
+  "websiteUri": "https://solskenroofing.com/",
+  "userRatingCount": 32,
+  "displayName": {
+   "text": "Solsken Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ07-ktKMRwVQRT62ZAujZQuo",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 287-4835",
+  "internationalPhoneNumber": "+1 541-287-4835",
+  "formattedAddress": "2645 Suzanne Way #2d, Eugene, OR 97408",
+  "rating": 4.9,
+  "websiteUri": "https://nwrspros.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+  "userRatingCount": 60,
+  "displayName": {
+   "text": "NW Roofing and Siding Pros",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJe_rH1L0dwVQRM6L9slsHLlE",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 870-2921",
+  "internationalPhoneNumber": "+1 541-870-2921",
+  "formattedAddress": "305 Ellie Ln, Eugene, OR 97401",
+  "rating": 4.8,
+  "websiteUri": "http://www.prohomeroofs.com/",
+  "userRatingCount": 36,
+  "displayName": {
+   "text": "Prohome Roofers",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJfyOZclDgwFQREsQJ4BaYUpA",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 744-2448",
+  "internationalPhoneNumber": "+1 541-744-2448",
+  "formattedAddress": "1500 S A St, Springfield, OR 97477",
+  "rating": 4.3,
+  "websiteUri": "http://www.mckroof.com/",
+  "userRatingCount": 46,
+  "displayName": {
+   "text": "Mckenzie Roofing Inc",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJwyjfwUNS0KcRbg12ns1W7Dw",
+  "types": [
+   "roofing_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 915-3326",
+  "internationalPhoneNumber": "+1 541-915-3326",
+  "formattedAddress": "1820 N 42nd St A8, Springfield, OR 97477",
+  "rating": 5,
+  "websiteUri": "https://oregonshieldroofing.com/",
+  "userRatingCount": 82,
+  "displayName": {
+   "text": "Oregon Shield Roofing and Construction LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ-7b_HgDhwFQRYHGG-z74-FY",
+  "types": [
+   "roofing_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "formattedAddress": "5335 Daisy St, Springfield, OR 97478",
+  "rating": 5,
+  "websiteUri": "https://www.facebook.com/share/1AesSvoC8d/?mibextid=wwXIfr",
+  "userRatingCount": 1,
+  "displayName": {
+   "text": "Angel\u2019s Supreme Construction LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJZwcR-WoNjCcRjvM72A0bo8c",
+  "types": [
+   "roofing_contractor",
+   "painter",
+   "general_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 521-4049",
+  "internationalPhoneNumber": "+1 541-521-4049",
+  "formattedAddress": "5270 Squirrel St, Springfield, OR 97478",
+  "rating": 4.9,
+  "websiteUri": "http://www.prideroofingandpaint.com/",
+  "userRatingCount": 57,
+  "displayName": {
+   "text": "Pride Roofing and Paint",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJzZ9c8zFusYcRnbQVLJaFWFs",
+  "types": [
+   "roofing_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 913-7363",
+  "internationalPhoneNumber": "+1 541-913-7363",
+  "formattedAddress": "1743 Rainbow Dr suite A, Springfield, OR 97477",
+  "rating": 5,
+  "websiteUri": "https://pictureperfectroofingor.com/",
+  "userRatingCount": 72,
+  "displayName": {
+   "text": "Picture Perfect Roofing & Construction LLC ccb#237690",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJgXs2bfkxwVQRAMpNGmQ7dak",
+  "types": [
+   "roofing_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 868-5972",
+  "internationalPhoneNumber": "+1 541-868-5972",
+  "formattedAddress": "3584 Yolanda Ave, Springfield, OR 97477",
+  "rating": 4.5,
+  "userRatingCount": 18,
+  "displayName": {
+   "text": "Carter Construction Roofing and Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJl4EcVbITWyMRC5ujG009ZPw",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 228-2117",
+  "internationalPhoneNumber": "+1 541-228-2117",
+  "formattedAddress": "37465 Riverside Dr, Pleasant Hill, OR 97455",
+  "rating": 5,
+  "websiteUri": "https://peakprosnw.com/",
+  "userRatingCount": 43,
+  "displayName": {
+   "text": "Peak Pros Roofing & Construction",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJf1-1U8sCwVQRHXd7SlcrFMQ",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 747-9038",
+  "internationalPhoneNumber": "+1 541-747-9038",
+  "formattedAddress": "4107 Industrial Ave #12, Springfield, OR 97478",
+  "rating": 4.8,
+  "websiteUri": "http://romanroofingandconstruction.com/",
+  "userRatingCount": 16,
+  "displayName": {
+   "text": "Roman Roofing and Construction Llc",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJI0Tll2vMG2kRCqvAR87JhAk",
+  "types": [
+   "roofing_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 200-6846",
+  "internationalPhoneNumber": "+1 541-200-6846",
+  "formattedAddress": "1090 Gateway Loop, Springfield, OR 97477",
+  "rating": 5,
+  "websiteUri": "https://www.swiftroofing.us/services",
+  "userRatingCount": 7,
+  "displayName": {
+   "text": "Swift Roofing LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJu0wVBbbgwFQR_9vGeWoKGuQ",
+  "types": [
+   "roofing_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 736-1274",
+  "internationalPhoneNumber": "+1 541-736-1274",
+  "formattedAddress": "1060 54th Pl, Springfield, OR 97478",
+  "rating": 5,
+  "userRatingCount": 4,
+  "displayName": {
+   "text": "T D Rich Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJOXAnqTjhwFQRLJnIMsDmAUU",
+  "types": [
+   "roofing_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 606-0509",
+  "internationalPhoneNumber": "+1 541-606-0509",
+  "formattedAddress": "2020 Main St, Springfield, OR 97477",
+  "rating": 4.2,
+  "websiteUri": "http://rooferseugene.com/",
+  "userRatingCount": 50,
+  "displayName": {
+   "text": "Above The Rest",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ7wy5pnbhwFQRWpz7ee3uJXo",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "service",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 744-0640",
+  "internationalPhoneNumber": "+1 541-744-0640",
+  "formattedAddress": "4992 Main St, Springfield, OR 97478",
+  "rating": 5,
+  "websiteUri": "http://www.mmqualityconstructionroofing.com/",
+  "userRatingCount": 3,
+  "displayName": {
+   "text": "M&M Quality Construction and Roofing LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJmVo-F38xwVQRCgZ1Q9jvJyM",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(801) 259-3557",
+  "internationalPhoneNumber": "+1 801-259-3557",
+  "formattedAddress": "2202 S 8th St, Cottage Grove, OR 97424",
+  "rating": 5,
+  "websiteUri": "https://rootedroofing.com/",
+  "userRatingCount": 11,
+  "displayName": {
+   "text": "Rooted Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJU7Fo6gv_wFQRj5O7X6ci5co",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 234-2137",
+  "internationalPhoneNumber": "+1 541-234-2137",
+  "formattedAddress": "378 State Hwy 99 N Ste B, Junction City, OR 97448",
+  "rating": 5,
+  "websiteUri": "https://www.skyriseroofs.com/",
+  "userRatingCount": 4,
+  "displayName": {
+   "text": "Skyrise Roofing & Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJTWGq9H3_wFQR4n896QMA5yk",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 998-7663",
+  "internationalPhoneNumber": "+1 541-998-7663",
+  "formattedAddress": "92666 OR-99E, Junction City, OR 97448",
+  "rating": 4.4,
+  "userRatingCount": 7,
+  "displayName": {
+   "text": "Parker Roofing & Construction",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJVVXxiPoux1QRhI-dKARGBG8",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 408-7053",
+  "internationalPhoneNumber": "+1 541-408-7053",
+  "formattedAddress": "47929 W Commercial St, Oakridge, OR 97463",
+  "rating": 5,
+  "userRatingCount": 1,
+  "displayName": {
+   "text": "Trudell Roofing Company, Llc",
+   "languageCode": "en"
+  }
+ }
+]

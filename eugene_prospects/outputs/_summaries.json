@@ -1,0 +1,587 @@
+{
+ "roofing": {
+  "kept": 35,
+  "dropped": [
+   [
+    "Rooted Roofing",
+    "no rating"
+   ],
+   [
+    "Over the top roofing",
+    "no rating"
+   ],
+   [
+    "The Steel House",
+    "wrong type for trade"
+   ]
+  ],
+  "flagged": [
+   [
+    "Solsken Roofing",
+    [
+     "out-of-state area code 971"
+    ]
+   ],
+   [
+    "Angel\u2019s Supreme Construction LLC",
+    [
+     "thin reviews (1) \u2014 low confidence",
+     "social-only web presence (site gap)"
+    ]
+   ],
+   [
+    "Picture Perfect Roofing & Construction LLC ccb#237690",
+    [
+     "long/keyword-stuffed name"
+    ]
+   ],
+   [
+    "Carter Construction Roofing and Gutters",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "T D Rich Roofing",
+    [
+     "perfect rating on only 4 reviews",
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "M&M Quality Construction and Roofing LLC",
+    [
+     "perfect rating on only 3 reviews"
+    ]
+   ],
+   [
+    "Rooted Roofing",
+    [
+     "out-of-state area code 801",
+     "shares phone with another listing (possible duplicate)"
+    ]
+   ],
+   [
+    "Skyrise Roofing & Gutters",
+    [
+     "perfect rating on only 4 reviews"
+    ]
+   ],
+   [
+    "Parker Roofing & Construction",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Trudell Roofing Company, Llc",
+    [
+     "thin reviews (1) \u2014 low confidence",
+     "no website (site gap)"
+    ]
+   ]
+  ],
+  "no_site": [
+   "T D Rich Roofing",
+   "Angel\u2019s Supreme Construction LLC",
+   "Trudell Roofing Company, Llc",
+   "Carter Construction Roofing and Gutters",
+   "Parker Roofing & Construction"
+  ]
+ },
+ "HVAC": {
+  "kept": 26,
+  "dropped": [
+   [
+    "Marshall's Specialty Services",
+    "wrong type for trade"
+   ],
+   [
+    "Johnstone Supply",
+    "supplier / wholesaler"
+   ],
+   [
+    "Pacific Air Comfort Inc",
+    "below 4.0"
+   ],
+   [
+    "Johnson Air Products",
+    "supplier / wholesaler"
+   ],
+   [
+    "NuWave Heating & Air Conditioning Inc.",
+    "below 4.0"
+   ],
+   [
+    "MacDonald-Miller Facility Solutions",
+    "below 4.0"
+   ],
+   [
+    "Emerald Valley Weatherization",
+    "wrong type for trade"
+   ],
+   [
+    "A&R HVAC Mechanical Services LLC",
+    "below 4.0"
+   ],
+   [
+    "Addcox Heating Center",
+    "out of market (Roseburg, OR)"
+   ]
+  ],
+  "flagged": [
+   [
+    "Home Comfort Heating & Air Conditioning, Plumbing and Electrical",
+    [
+     "long/keyword-stuffed name"
+    ]
+   ],
+   [
+    "Reynolds Electric, Plumbing, Heating and Air",
+    [
+     "shares address with another listing (possible cluster)"
+    ]
+   ],
+   [
+    "Majestic Heating & AC",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Eugene Heating and Air Conditioning",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "At Your Service Heating, Air Conditioning & Appliance Repair",
+    [
+     "long/keyword-stuffed name"
+    ]
+   ],
+   [
+    "Sunset Heating & Air Inc",
+    [
+     "shares phone with another listing (possible duplicate)"
+    ]
+   ],
+   [
+    "Chase Brothers Heating and Cooling LLC",
+    [
+     "perfect rating on only 4 reviews",
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "AMBIENT HEATING AND COOLING LLC",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Sunset Heating & Air Inc",
+    [
+     "thin reviews (2) \u2014 low confidence",
+     "shares phone with another listing (possible duplicate)"
+    ]
+   ],
+   [
+    "58 Heating and Air Conditioning",
+    [
+     "thin reviews (1) \u2014 low confidence",
+     "no website (site gap)"
+    ]
+   ]
+  ],
+  "no_site": [
+   "Majestic Heating & AC",
+   "Chase Brothers Heating and Cooling LLC",
+   "58 Heating and Air Conditioning",
+   "Eugene Heating and Air Conditioning",
+   "AMBIENT HEATING AND COOLING LLC"
+  ]
+ },
+ "kitchen and bath": {
+  "kept": 22,
+  "dropped": [
+   [
+    "Keller Supply Kitchen & Bath Showcase",
+    "supplier / wholesaler"
+   ],
+   [
+    "Oregon Bath and Kitchen",
+    "out of market (Salem, OR)"
+   ],
+   [
+    "Cascade Home Center Creswell",
+    "wrong type for trade"
+   ],
+   [
+    "SH Custom Cabinets",
+    "below 4.0"
+   ],
+   [
+    "Kerns Cabinets & Construction",
+    "below 4.0"
+   ],
+   [
+    "Cascade Home Center of Cottage Grove",
+    "wrong type for trade"
+   ],
+   [
+    "Cascade Home Center of Cottage Grove",
+    "wrong type for trade"
+   ],
+   [
+    "Reality Homes - Creswell - Model Home",
+    "below 4.0"
+   ],
+   [
+    "Tractor Supply Co.",
+    "supplier / wholesaler"
+   ],
+   [
+    "Convergence Kitchen & Bath",
+    "out of market (Salem, OR)"
+   ],
+   [
+    "Surface Kitchen and Bath",
+    "out of market (Bend, OR)"
+   ],
+   [
+    "Pacific Coast Kitchen and Bath",
+    "out of market (Coquille, OR)"
+   ],
+   [
+    "Bathrooms & Kitchens Plus LLC",
+    "out of market (Payette, ID)"
+   ],
+   [
+    "Your Kitchen & Bath",
+    "out of market (Roseburg, OR)"
+   ]
+  ],
+  "flagged": [
+   [
+    "Emerald Bath Works",
+    [
+     "shares address with another listing (possible cluster)"
+    ]
+   ],
+   [
+    "Accurate Remodeling",
+    [
+     "perfect rating on only 4 reviews"
+    ]
+   ],
+   [
+    "Lane Marble Interiors Inc, open BY APPOINTMENT ONLY",
+    [
+     "long/keyword-stuffed name"
+    ]
+   ],
+   [
+    "Custom Cabinets Eugene Oregon",
+    [
+     "thin reviews (1) \u2014 low confidence",
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Stan clark construction LLC",
+    [
+     "no website (site gap)"
+    ]
+   ]
+  ],
+  "no_site": [
+   "Custom Cabinets Eugene Oregon",
+   "Stan clark construction LLC"
+  ]
+ },
+ "plumbing": {
+  "kept": 27,
+  "dropped": [
+   [
+    "The Plumbing Works",
+    "below 4.0"
+   ],
+   [
+    "Ace Equipment Specialty Services, Inc.",
+    "wrong type for trade"
+   ],
+   [
+    "Water Guy",
+    "below 4.0"
+   ],
+   [
+    "Cascade Plumbing & Supply Inc",
+    "below 4.0"
+   ]
+  ],
+  "flagged": [
+   [
+    "Kevin Cohen Plumbing",
+    [
+     "shares address with another listing (possible cluster)"
+    ]
+   ],
+   [
+    "Reynolds Electric, Plumbing, Heating and Air",
+    [
+     "shares address with another listing (possible cluster)"
+    ]
+   ],
+   [
+    "Drain Raider Rooter Services LLC",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Home Comfort Heating & Air Conditioning, Plumbing and Electrical",
+    [
+     "long/keyword-stuffed name"
+    ]
+   ],
+   [
+    "Alpha Plumbing & Rooter Service LLC",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Sniders Plumbing",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Don Lewis Plumbing Service LLC",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Mayday Plumbing Co.",
+    [
+     "thin reviews (2) \u2014 low confidence"
+    ]
+   ],
+   [
+    "Signature Plumbing Corp",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Noah's Plumbing & Drain",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "A Austin 1-STOP Plumbing",
+    [
+     "thin reviews (1) \u2014 low confidence"
+    ]
+   ]
+  ],
+  "no_site": [
+   "Don Lewis Plumbing Service LLC",
+   "Signature Plumbing Corp",
+   "Sniders Plumbing",
+   "Noah's Plumbing & Drain",
+   "Drain Raider Rooter Services LLC",
+   "Alpha Plumbing & Rooter Service LLC"
+  ]
+ },
+ "electrical": {
+  "kept": 35,
+  "dropped": [
+   [
+    "Eugene Water & Electric Board",
+    "below 4.0"
+   ],
+   [
+    "Wheeler Electric Inc",
+    "below 4.0"
+   ],
+   [
+    "Sunset Electric Inc",
+    "below 4.0"
+   ],
+   [
+    "C & S Electric Co Inc",
+    "below 4.0"
+   ],
+   [
+    "J K Guckenberger Electrical",
+    "below 4.0"
+   ],
+   [
+    "Olsson Industrial Electric",
+    "below 4.0"
+   ],
+   [
+    "Innovative Cabling Concepts",
+    "below 4.0"
+   ]
+  ],
+  "flagged": [
+   [
+    "Lite Electric Services",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Reynolds Electric, Plumbing, Heating and Air",
+    [
+     "shares address with another listing (possible cluster)"
+    ]
+   ],
+   [
+    "Superior Electric & Construction, LLC",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Lit Electric & Contracting LLC",
+    [
+     "thin reviews (2) \u2014 low confidence"
+    ]
+   ],
+   [
+    "Scofield Electric LLC",
+    [
+     "shares address with another listing (possible cluster)"
+    ]
+   ],
+   [
+    "EC Electric",
+    [
+     "thin reviews (1) \u2014 low confidence"
+    ]
+   ]
+  ],
+  "no_site": [
+   "Lite Electric Services",
+   "Superior Electric & Construction, LLC"
+  ]
+ },
+ "gutters": {
+  "kept": 17,
+  "dropped": [
+   [
+    "Good As New Roofing",
+    "wrong type for trade"
+   ],
+   [
+    "Arrowhead Roof Cleaning & Exteriors",
+    "wrong type for trade"
+   ],
+   [
+    "Ace Home Services",
+    "wrong type for trade"
+   ],
+   [
+    "Gutter Cleaning of Eugene OR",
+    "no rating"
+   ],
+   [
+    "Cutting Edge Window Cleaning Services",
+    "wrong type for trade"
+   ],
+   [
+    "Mc Kenzie Gutter Inc",
+    "below 4.0"
+   ],
+   [
+    "AMERICAN SEAMLESS GUTTERING INC",
+    "below 4.0"
+   ],
+   [
+    "PNW Property Care LLC",
+    "wrong type for trade"
+   ],
+   [
+    "Affordable Gutter Care, Inc",
+    "out of market (Waldport, OR)"
+   ],
+   [
+    "Patriot Pro Wash",
+    "wrong type for trade"
+   ],
+   [
+    "Eastside Rollforming Specialties",
+    "wrong type for trade"
+   ],
+   [
+    "Devine Gutters",
+    "no rating"
+   ],
+   [
+    "Northern Willamette Valley Gutter",
+    "out of market (Lebanon, OR)"
+   ]
+  ],
+  "flagged": [
+   [
+    "Diamond Gutters",
+    [
+     "thin reviews (1) \u2014 low confidence",
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Fast Gutter Pros",
+    [
+     "thin reviews (1) \u2014 low confidence",
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Carter Construction Roofing and Gutters",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Hedge Carters Continuous Gttr",
+    [
+     "no website (site gap)"
+    ]
+   ],
+   [
+    "Skyrise Roofing & Gutters",
+    [
+     "perfect rating on only 4 reviews"
+    ]
+   ],
+   [
+    "Devine Gutters",
+    [
+     "thin reviews (2) \u2014 low confidence",
+     "shares address with another listing (possible cluster)",
+     "shares phone with another listing (possible duplicate)"
+    ]
+   ],
+   [
+    "Expert Rain Gutters LLC.",
+    [
+     "no website (site gap)"
+    ]
+   ]
+  ],
+  "no_site": [
+   "Diamond Gutters",
+   "Fast Gutter Pros",
+   "Carter Construction Roofing and Gutters",
+   "Hedge Carters Continuous Gttr",
+   "Expert Rain Gutters LLC."
+  ]
+ }
+}

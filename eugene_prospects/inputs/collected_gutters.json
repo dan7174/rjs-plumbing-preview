@@ -1,0 +1,540 @@
+[
+ {
+  "id": "ChIJXXZPnREewVQRACvAnfbjzsc",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 344-1500",
+  "internationalPhoneNumber": "+1 541-344-1500",
+  "formattedAddress": "207 E 5th Ave, Eugene, OR 97401",
+  "rating": 4.7,
+  "websiteUri": "https://oregongutterservice.com/eugene_oregon_gutter_service/",
+  "userRatingCount": 196,
+  "displayName": {
+   "text": "Eugene Oregon Gutter Service",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ_UpPNM8dwVQRNHHPXAE72oY",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 968-4657",
+  "internationalPhoneNumber": "+1 541-968-4657",
+  "formattedAddress": "447 Wilkie St, Eugene, OR 97402",
+  "rating": 4.6,
+  "websiteUri": "https://www.accuracygutterseugene.com/",
+  "userRatingCount": 41,
+  "displayName": {
+   "text": "Accuracy Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ1eOvZXoewVQRYyiLIoAVIc0",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 520-5679",
+  "internationalPhoneNumber": "+1 541-520-5679",
+  "formattedAddress": "1450 W 7th Ave, Eugene, OR 97402",
+  "rating": 4.7,
+  "websiteUri": "http://www.eugenegutterservice.com/",
+  "userRatingCount": 41,
+  "displayName": {
+   "text": "Eugene Gutter Service",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ1XvgNi5DkFQRLuCqSv6H2eA",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 725-6364",
+  "internationalPhoneNumber": "+1 541-725-6364",
+  "formattedAddress": "3922 W 1st Ave Ste D, Eugene, OR 97402",
+  "rating": 4.9,
+  "websiteUri": "https://www.pacificgutter.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb-eugene&utm_content=website",
+  "userRatingCount": 129,
+  "displayName": {
+   "text": "Pacific Gutter Company",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ46Kb3lfhwFQRea9usjNyeOk",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 952-1727",
+  "internationalPhoneNumber": "+1 541-952-1727",
+  "formattedAddress": "771 Ash St, Springfield, OR 97477",
+  "rating": 5,
+  "websiteUri": "https://gutterprosoregon.com/",
+  "userRatingCount": 22,
+  "displayName": {
+   "text": "Gutter Pros, LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJi_QRQv2vTSIRnfcjyMGrjOk",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 900-7073",
+  "internationalPhoneNumber": "+1 541-900-7073",
+  "formattedAddress": "1212 Willamette St, Eugene, OR 97401",
+  "rating": 5,
+  "websiteUri": "https://www.goodasnewroofing.com/",
+  "userRatingCount": 126,
+  "displayName": {
+   "text": "Good As New Roofing",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJc2dOXywxwVQRGd56cNx8VXs",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 649-1507",
+  "internationalPhoneNumber": "+1 541-649-1507",
+  "formattedAddress": "207 E 5th Ave Ste 234, Eugene, OR 97401",
+  "rating": 4.9,
+  "websiteUri": "https://www.oregonmetalroofingandgutters.com/",
+  "userRatingCount": 59,
+  "displayName": {
+   "text": "Oregon Metal Roofing and Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJYZYsvaQfwVQRo9114waj_CY",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 236-4010",
+  "internationalPhoneNumber": "+1 541-236-4010",
+  "formattedAddress": "860 Conger St, Eugene, OR 97402",
+  "rating": 4.3,
+  "websiteUri": "https://www.leaffilter.com/locations/oregon/eugene/?utm_source=gbp&utm_medium=organic&utm_campaign=Oregon",
+  "userRatingCount": 138,
+  "displayName": {
+   "text": "LeafFilter Gutter Installation & Guards",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJJ-gPs7bjwFQRjonm8W26U4Y",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(458) 215-0876",
+  "internationalPhoneNumber": "+1 458-215-0876",
+  "formattedAddress": "1700 Crescent Ave, Eugene, OR 97408",
+  "rating": 5,
+  "userRatingCount": 1,
+  "displayName": {
+   "text": "Diamond Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJExLQI8QdwVQREEvfAHdOvQE",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 246-6261",
+  "internationalPhoneNumber": "+1 541-246-6261",
+  "formattedAddress": "4040 Wood Ave, Eugene, OR 97402",
+  "rating": 5,
+  "userRatingCount": 1,
+  "displayName": {
+   "text": "Fast Gutter Pros",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJJbbCQwAfwVQR5-e2rYVibbY",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 206-4548",
+  "internationalPhoneNumber": "+1 541-206-4548",
+  "formattedAddress": "207 E 5th Ave #255, Eugene, OR 97401",
+  "rating": 4.9,
+  "websiteUri": "https://arrowheadroofs.com/",
+  "userRatingCount": 57,
+  "displayName": {
+   "text": "Arrowhead Roof Cleaning & Exteriors",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJG3ZOjE0dwVQRvhYFSEGiJw4",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 246-8828",
+  "internationalPhoneNumber": "+1 541-246-8828",
+  "formattedAddress": "243 Grimes St, Eugene, OR 97402",
+  "rating": 4.9,
+  "websiteUri": "https://www.acehomeservicesor.com/",
+  "userRatingCount": 183,
+  "displayName": {
+   "text": "Ace Home Services",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJSfaU_gxNgK4RYOFyBWCPtHU",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 554-5436",
+  "internationalPhoneNumber": "+1 541-554-5436",
+  "formattedAddress": "90304 Eaton Ln, Junction City, OR 97448",
+  "rating": 5,
+  "websiteUri": "http://willamettevalleygutterguys.com/",
+  "userRatingCount": 6,
+  "displayName": {
+   "text": "Willamette Valley Gutter Guys LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJR_N52wXiwFQR5RFj2G4mqHU",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 216-4057",
+  "internationalPhoneNumber": "+1 541-216-4057",
+  "formattedAddress": "1800 Cal Young Rd, Eugene, OR 97401",
+  "websiteUri": "https://guttercleaningeugeneor.top/",
+  "displayName": {
+   "text": "Gutter Cleaning of Eugene OR",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJo835XCrhwFQRLEInSP4APbQ",
+  "types": [
+   "roofing_contractor",
+   "general_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 357-4953",
+  "internationalPhoneNumber": "+1 541-357-4953",
+  "formattedAddress": "1265 35th St, Springfield, OR 97478",
+  "rating": 4.9,
+  "websiteUri": "https://www.highridgepro.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=springfield",
+  "userRatingCount": 148,
+  "displayName": {
+   "text": "High Ridge Roofing & Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJqbEMc_PhwFQRdgS9w9OcH4U",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 606-2618",
+  "internationalPhoneNumber": "+1 541-606-2618",
+  "formattedAddress": "2575 Roosevelt Blvd, Eugene, OR 97402",
+  "rating": 4.8,
+  "websiteUri": "https://www.cuttingedgewindowcleaningservices.com/",
+  "userRatingCount": 224,
+  "displayName": {
+   "text": "Cutting Edge Window Cleaning Services",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJgXs2bfkxwVQRAMpNGmQ7dak",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 868-5972",
+  "internationalPhoneNumber": "+1 541-868-5972",
+  "formattedAddress": "3584 Yolanda Ave, Springfield, OR 97477",
+  "rating": 4.5,
+  "userRatingCount": 18,
+  "displayName": {
+   "text": "Carter Construction Roofing and Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ3av13rstwVQRRVZ5O9rvB9M",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 942-3630",
+  "internationalPhoneNumber": "+1 541-942-3630",
+  "formattedAddress": "311 S Mill St, Springfield, OR 97477",
+  "rating": 4.4,
+  "userRatingCount": 17,
+  "displayName": {
+   "text": "Hedge Carters Continuous Gttr",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJIw3YCFDgwFQRLGSFRPOJZmw",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 747-6896",
+  "internationalPhoneNumber": "+1 541-747-6896",
+  "formattedAddress": "Springfield, OR 97477",
+  "rating": 3,
+  "websiteUri": "http://www.mckroof.com/",
+  "userRatingCount": 1,
+  "displayName": {
+   "text": "Mc Kenzie Gutter Inc",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJwyjfwUNS0KcRbg12ns1W7Dw",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 915-3326",
+  "internationalPhoneNumber": "+1 541-915-3326",
+  "formattedAddress": "1820 N 42nd St A8, Springfield, OR 97477",
+  "rating": 5,
+  "websiteUri": "https://oregonshieldroofing.com/",
+  "userRatingCount": 82,
+  "displayName": {
+   "text": "Oregon Shield Roofing and Construction LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJi0-rPeDewFQRD1DVtzWy5w4",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 747-4947",
+  "internationalPhoneNumber": "+1 541-747-4947",
+  "formattedAddress": "85477 Jasper Park Rd, Pleasant Hill, OR 97455",
+  "rating": 2.6,
+  "websiteUri": "http://www.americanseamlessguttering.com/",
+  "userRatingCount": 7,
+  "displayName": {
+   "text": "AMERICAN SEAMLESS GUTTERING INC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJ-TrlVIvhwFQRiupubUvptm4",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 870-2110",
+  "internationalPhoneNumber": "+1 541-870-2110",
+  "formattedAddress": "1820 N 42nd St, Springfield, OR 97477",
+  "rating": 4.7,
+  "websiteUri": "https://pnwpropertycarellc.com/",
+  "userRatingCount": 23,
+  "displayName": {
+   "text": "PNW Property Care LLC",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJSQI02srXwVQRzJ4j50sHQvM",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 256-1080",
+  "internationalPhoneNumber": "+1 541-256-1080",
+  "formattedAddress": "5625 E Alsea Hwy, Waldport, OR 97394",
+  "rating": 4.4,
+  "websiteUri": "https://www.affordableguttercare.com/",
+  "userRatingCount": 39,
+  "displayName": {
+   "text": "Affordable Gutter Care, Inc",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJdxt6sJ4nwVQR_cKAq-dO4XE",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(458) 209-0121",
+  "internationalPhoneNumber": "+1 458-209-0121",
+  "formattedAddress": "826 Osprey Loop, Creswell, OR 97426",
+  "rating": 5,
+  "websiteUri": "https://patriotprowashor.com/",
+  "userRatingCount": 4,
+  "displayName": {
+   "text": "Patriot Pro Wash",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJE7S8464mwVQRD7BDKNI-Xqg",
+  "types": [
+   "health",
+   "point_of_interest",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 895-2288",
+  "internationalPhoneNumber": "+1 541-895-2288",
+  "formattedAddress": "295 N Mill St, Creswell, OR 97426",
+  "rating": 4.3,
+  "userRatingCount": 4,
+  "displayName": {
+   "text": "Eastside Rollforming Specialties",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJU7Fo6gv_wFQRj5O7X6ci5co",
+  "types": [
+   "roofing_contractor",
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 234-2137",
+  "internationalPhoneNumber": "+1 541-234-2137",
+  "formattedAddress": "378 State Hwy 99 N Ste B, Junction City, OR 97448",
+  "rating": 5,
+  "websiteUri": "https://www.skyriseroofs.com/",
+  "userRatingCount": 4,
+  "displayName": {
+   "text": "Skyrise Roofing & Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJkxyZj1_-wFQRZcQukGqV0Co",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 726-9900",
+  "internationalPhoneNumber": "+1 541-726-9900",
+  "formattedAddress": "200 State Hwy 99 N, Junction City, OR 97448",
+  "rating": 4,
+  "websiteUri": "https://www.devinegutters.com/",
+  "userRatingCount": 2,
+  "displayName": {
+   "text": "Devine Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJdVx3YLVJtGoROi2Q3gEAnc0",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 726-9900",
+  "internationalPhoneNumber": "+1 541-726-9900",
+  "formattedAddress": "200 State Hwy 99 N, Junction City, OR 97448",
+  "websiteUri": "https://www.devinegutters.com/",
+  "displayName": {
+   "text": "Devine Gutters",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJbx1vVzJFC68R4ruygZU7QwA",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(866) 767-4958",
+  "internationalPhoneNumber": "+1 866-767-4958",
+  "formattedAddress": "38130 Payne Dr, Lebanon, OR 97355",
+  "rating": 5,
+  "websiteUri": "https://www.nwvgutter.com/",
+  "userRatingCount": 1,
+  "displayName": {
+   "text": "Northern Willamette Valley Gutter",
+   "languageCode": "en"
+  }
+ },
+ {
+  "id": "ChIJQVclf9UEwVQRz_CpKQo80Ak",
+  "types": [
+   "point_of_interest",
+   "service",
+   "establishment"
+  ],
+  "nationalPhoneNumber": "(541) 935-0200",
+  "internationalPhoneNumber": "+1 541-935-0200",
+  "formattedAddress": "29720 Jeans Rd # 30, Veneta, OR 97487",
+  "rating": 4.3,
+  "userRatingCount": 6,
+  "displayName": {
+   "text": "Expert Rain Gutters LLC.",
+   "languageCode": "en"
+  }
+ }
+]
