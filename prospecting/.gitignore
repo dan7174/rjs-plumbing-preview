@@ -1,0 +1,4 @@
+# Never commit anything that could carry the API key
+*.env
+.env
+**/key*.txt
