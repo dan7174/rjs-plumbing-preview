@@ -1,0 +1,38 @@
+{
+  "key": "willamette-valley-plumbing",
+  "name": "Willamette Valley — Plumbing",
+  "metro": "Willamette Valley, Oregon",
+  "trades": ["Plumber"],
+  "qualification": {
+    "marketRadiusMiles": 35,
+    "minRating": 0,
+    "minReviews": 0
+  },
+  "zones": [
+    {
+      "key": "mid-valley",
+      "name": "Mid-Valley",
+      "anchorCities": [
+        { "name": "Albany", "region": "OR", "latitude": 44.6365, "longitude": -123.1059 },
+        { "name": "Corvallis", "region": "OR", "latitude": 44.5646, "longitude": -123.262 }
+      ],
+      "nearbyCommunities": [
+        { "name": "Lebanon", "region": "OR", "latitude": 44.5365, "longitude": -122.9078 },
+        { "name": "Tangent", "region": "OR", "latitude": 44.5462, "longitude": -123.1062 },
+        { "name": "Philomath", "region": "OR", "latitude": 44.5404, "longitude": -123.3654 }
+      ]
+    },
+    {
+      "key": "north-valley",
+      "name": "North Valley (Salem area)",
+      "anchorCities": [
+        { "name": "Salem", "region": "OR", "latitude": 44.9429, "longitude": -123.0351 },
+        { "name": "Keizer", "region": "OR", "latitude": 44.9901, "longitude": -123.0262 }
+      ],
+      "nearbyCommunities": [
+        { "name": "Silverton", "region": "OR", "latitude": 45.0046, "longitude": -122.7831 },
+        { "name": "Stayton", "region": "OR", "latitude": 44.8007, "longitude": -122.7951 }
+      ]
+    }
+  ]
+}

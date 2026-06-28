@@ -1,0 +1,28 @@
+{
+  "name": "contractor-intelligence-engine",
+  "version": "5.0.0",
+  "description": "Contractor Intelligence Engine (CIE) — the data engine behind HomeBidPros. Continuously discovers, qualifies, enriches, scores, and maintains one permanent record per contractor.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "cie": "src/cli.js"
+  },
+  "scripts": {
+    "cie": "node --no-warnings src/cli.js",
+    "run-market": "node --no-warnings src/cli.js run willamette-valley-plumbing",
+    "stats": "node --no-warnings src/cli.js stats",
+    "list": "node --no-warnings src/cli.js list",
+    "test": "node --no-warnings --test 'test/*.test.js'"
+  },
+  "keywords": [
+    "contractor",
+    "marketplace",
+    "homebidpros",
+    "data-engine",
+    "google-places"
+  ],
+  "license": "UNLICENSED",
+  "private": true
+}
